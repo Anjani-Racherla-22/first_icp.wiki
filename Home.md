@@ -28,5 +28,14 @@ Welcome to the first_icp wiki!
 ![26](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(466).png)
 ![27](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(467).png)
 ![28](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(468).png)
+![08](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(448).png)
+![08](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(448).png)
+![08](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(448).png)
+![08](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(448).png)
+![08](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(448).png)
+![08](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(448).png)
+![08](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(448).png)
+![08](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(448).png)
+
 
 
