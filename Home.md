@@ -18,7 +18,9 @@
 ![11](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(451).png)
 # Fetched the final commits
 ![12](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(452).png)
+# Had That Created Index text File in Github
 ![13](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(453).png)
+# Created the src and doc folders in local disks
 ![14](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(454).png)
 ![15](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(455).png)
 ![16](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(456).png)
