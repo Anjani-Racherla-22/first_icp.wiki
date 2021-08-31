@@ -5,3 +5,4 @@ Welcome to the first_icp wiki!
 ![03](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(443).png)
 ![04](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(444).png)
 ![05](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(445).png)
+![06](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(446).png)
