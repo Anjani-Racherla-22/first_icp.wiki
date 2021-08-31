@@ -67,7 +67,7 @@
 ![38](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(478).png)
 # Create a issue
 ![39](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(479).png)
-# # Created a issue with text message as had a new branch as new fix and submit that issue
+ # Created a issue with text message as had a new branch as new fix and submit that issue
 ![40](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(480).png)
 # Issue submitted and close the issue
 ![41](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(481).png)
