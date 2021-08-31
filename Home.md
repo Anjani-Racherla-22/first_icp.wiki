@@ -22,7 +22,9 @@
 ![13](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(453).png)
 # Created the src and doc folders in local disks
 ![14](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(454).png)
+# Created the First icp project in WebStorm 
 ![15](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(455).png)
+# Had the src and doc folders in webstorm
 ![16](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(456).png)
 ![17](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(457).png)
 ![18](https://github.com/Anjani-Racherla-22/first_icp/blob/main/doc/Screenshot%20(458).png)
